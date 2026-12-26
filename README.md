@@ -13,7 +13,7 @@ A sattvic vegetarian Bengali cookbook for devotees, in Bengali and English. Tap 
 - Bhog and prasad dishes, with cooking tips for offerings
 - Paneer, chhana, potol, jackfruit, sweets, snacks and dishes from around the world
 - Help for shopping in the US: what to look for on labels, and what to use instead
-- Search by ingredient, shopping list, cook mode and timers
+- Search by name, recipe number or ingredient, shopping list, cook mode and timers
 
 ## What is left out
 
